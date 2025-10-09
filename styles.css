@@ -82,7 +82,11 @@ body {
   margin-bottom: 1rem;
   animation: fadeInUp 1s ease-out;
   color: #000000;
-  text-shadow: -1px -1px 0 white, 1px -1px 0 white, -1px 1px 0 white, 1px 1px 0 white;
+  text-shadow: 
+    -1px -1px 0 white, 
+    1px -1px 0 white, 
+    -1px 1px 0 white, 
+    1px 1px 0 white;
 }
 .hero-content{
   margin-top: 0.1rem;
