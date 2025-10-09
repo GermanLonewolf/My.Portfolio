@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>my portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Lone<span>Wolf</span></div>
+      <div class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm Abraham Joseph</h1>
+      <p class="subtitle">A passionate junior front-end developer specializing in building responsive and user-friendly web applications using JavaScript, HTML & CSS</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="section section-white">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Me</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-content">
+        <div class="profile-image">
+          <img src="images/myphoto.jpg">
+        </div>
+        <div>
+          <p class="about-text">
+          I'm a passionate self-taught junior front-end developer with a love for creating clean, efficient code, and beautiful user experiences. Currently focused on web development technologies and always eager to learn new skills and tackle challenging projects. I enjoy turning complex problems into simple, elegant solutions.</p>
+          <p class="about-text">My journey in web development started with HTML and CSS, and has since expanded to include JavaScript. I'm constantly learning new technologies and techniques to improve my skills.</p>
+          <p class="about-text">When I’m not coding, you’ll catch me leveling up my skills, sharing ideas with the community, reading, or just recharging with some good music and fresh air. I love to watch movies too. </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="skills">
+    <h3 class="skills-title">Skills & Technologies</h3>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <i class="fab fa-js-square"></i>
+        <span>JavaScript</span>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-html5"></i>
+        <span>HTML5</span>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-css3-alt"></i>
+        <span>CSS3</span>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-git-alt"></i>
+        <span>Git</span>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="section section-gray">
+    <div class="container">
+      <div class="section-title">
+        <h2>My Projects</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Here are some of the projects I've worked on. Each one represents a step in my journey as a developer.
+        </p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image project-1">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">E-Commerce Website</h3>
+            <p class="project-description">A modern, responsive gadget e-commerce website built with pure HTML, CSS, and JavaScript. It features an interactive product catalog, dynamic cart and checkout system, and seamless WhatsApp order integration, all designed to deliver a fast, clean, and user-friendly shopping experience across devices.</p>
+            <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="https://germanlonewolf.github.io/gadget-store-pius-/index.html" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image project-2">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Weather App</h3>
+                        <p class="project-description">
+                            A responsive weather application using vanilla JavaScript and a weather API, 
+                            with location-based forecasts and beautiful animations.
+                        </p>
+                        <div class="project-links"> 
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section section-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">
+                    I'm always open to discussing new opportunities and interesting projects.
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div>
+                    <form class="contact-form" id="contact-form" action="https://formspree.io/f/xpwydjkv" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" class="form-input"  placeholder="input your name here..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" class="form-input"  placeholder="input your email here..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message.</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p><a href="mailto:abrahamjoseph2040@gmail.com">abrahamjoseph2040@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/2348052470223">08052470223</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Edo State, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Connect With Me</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-link social-github">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Abraham Joseph. All rights reserved.</p>
+    </div>
+  </footer>
+  
+<script src="js/script.js"></script>
+</body>
+</html>
